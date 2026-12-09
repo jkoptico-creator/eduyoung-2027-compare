@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>EduYoung 2027 — five website prototypes · comparison</title>
+<meta name="description" content="Internal comparison of five EduYoung 2027 website prototypes, with the current public homepage, research shortlist and review board.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root { --ink:#16181b; --mute:#5d636b; --line:#d9dcdf; --paper:#f6f5f2; --card:#fff; --acc:#0b6e5f; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif; color:var(--ink); background:var(--paper); line-height:1.55; word-break:keep-all; }
+  a { color:inherit; }
+  :focus-visible { outline:3px solid var(--acc); outline-offset:3px; border-radius:4px; }
+  .wrap { max-width:1280px; margin:0 auto; padding:0 24px; }
+  header.top { border-bottom:1px solid var(--line); background:var(--card); }
+  header.top .wrap { display:flex; flex-wrap:wrap; gap:12px 32px; align-items:baseline; justify-content:space-between; padding-top:20px; padding-bottom:20px; }
+  h1 { font-size:clamp(22px,2.4vw,30px); margin:0; letter-spacing:-.01em; }
+  .sub { color:var(--mute); margin:4px 0 0; font-size:15px; }
+  nav.docs { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:14px; }
+  nav.docs a { color:var(--mute); text-underline-offset:3px; }
+  section { padding:40px 0 8px; }
+  h2 { font-size:20px; margin:0 0 6px; }
+  .lede { color:var(--mute); margin:0 0 20px; max-width:72ch; font-size:15px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(360px,1fr)); gap:20px; }
+  .concept { background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; }
+  .shots { display:grid; grid-template-columns:3.2fr 1fr; gap:6px; background:#e9e8e4; padding:6px; }
+  .shots img { width:100%; height:100%; aspect-ratio:auto; object-fit:cover; object-position:top; display:block; border-radius:4px; background:#ddd; }
+  .shots .m { aspect-ratio: 390/844; }
+  .shots .d { aspect-ratio: 1440/900; }
+  .body { padding:16px 18px 18px; display:flex; flex-direction:column; gap:10px; flex:1; }
+  .title { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .title h3 { margin:0; font-size:20px; }
+  .tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:99px; border:1px solid currentColor; }
+  .tag.bold { color:#a3135a; } .tag.trust { color:#0b5a8a; } .tag.hybrid { color:#7a4b00; }
+  .ref { font-size:13px; color:var(--mute); margin:0; }
+  dl { margin:0; display:grid; grid-template-columns:max-content 1fr; gap:4px 12px; font-size:14px; }
+  dt { color:var(--mute); }
+  dd { margin:0; }
+  .actions { margin-top:auto; display:flex; gap:10px; flex-wrap:wrap; padding-top:6px; }
+  .btn { display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:0 16px; border-radius:8px; font-weight:600; font-size:15px; text-decoration:none; border:1px solid var(--ink); }
+  .btn.primary { background:var(--ink); color:#fff; }
+  .btn.ghost { color:var(--ink); background:transparent; }
+  .current { display:flex; gap:16px; align-items:center; flex-wrap:wrap; background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:14px 18px; font-size:15px; }
+  table { border-collapse:collapse; width:100%; background:var(--card); font-size:14px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#efeeea; font-weight:600; }
+  .board { display:grid; grid-template-columns: 120px repeat(3, 1fr) repeat(3, .42fr); gap:6px; align-items:start; font-size:13px; }
+  .board .h { font-weight:600; color:var(--mute); padding:4px 0; }
+  .board img { width:100%; display:block; border:1px solid var(--line); border-radius:4px; background:#ddd; }
+  .board .name { font-weight:700; padding-top:6px; }
+  .board a { display:block; }
+  .scroll-x { overflow-x:auto; padding-bottom:8px; }
+  .scroll-x .board { min-width:1100px; }
+  footer { color:var(--mute); font-size:13px; padding:32px 0 48px; }
+  @media (max-width: 520px) { .grid { grid-template-columns:1fr; } .wrap { padding:0 16px; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div>
+    <h1>EduYoung 2027 — five website prototypes</h1>
+    <p class="sub">Working prototypes for comparison on desktop and mobile · local demo AI (no data is sent) · not indexed</p>
+  </div>
+  <nav class="docs" aria-label="Documents">
+    <a href="#board">Review board</a>
+    <a href="#compare">Comparison</a>
+    <a href="docs/research/SHORTLIST.md">Research shortlist</a>
+    <a href="docs/DESIGN-MATRIX.md">Design matrix</a>
+    <a href="docs/SKILL-USAGE.md">Skill-use record</a>
+    <a href="docs/TEST-RESULTS.md">Test results</a>
+    <a href="docs/README.md">Run instructions</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section aria-labelledby="h-concepts">
+    <h2 id="h-concepts">The five concepts</h2>
+    <p class="lede">Each site is complete through the same journey: ask a free-text question → answer follow-up questions → open, edit and print an itinerary before giving contact details → choose what to share with an adviser → continue in a student-portal preview. Try the three test journeys with the example chips on each site.</p>
+    <div class="grid" id="concepts"></div>
+  </section>
+
+  <section aria-labelledby="h-current">
+    <h2 id="h-current">Current public homepage (unchanged)</h2>
+    <div class="current">
+      <span>The existing prototype stays at its current URL for comparison.</span>
+      <a class="btn ghost" href="https://jkoptico-creator.github.io/eduyoung-prototype/">Open current homepage ↗</a>
+    </div>
+  </section>
+
+  <section id="board" aria-labelledby="h-board">
+    <h2 id="h-board">Review board — rendered screenshots</h2>
+    <p class="lede">Desktop 1440×900 and mobile 390×844. First load, exactly one viewport down (or the equivalent first move for app-style concepts), and the completed itinerary for journey 1 (graduate · accounting · Melbourne · March). Click any image for full size.</p>
+    <div class="scroll-x"><div class="board" id="board-grid">
+      <div></div><div class="h">Desktop · first load</div><div class="h">Desktop · one viewport down</div><div class="h">Desktop · itinerary</div><div class="h">Mobile · first</div><div class="h">Mobile · down</div><div class="h">Mobile · itinerary</div>
+    </div></div>
+  </section>
+
+  <section id="compare" aria-labelledby="h-compare">
+    <h2 id="h-compare">Comparison</h2>
+    <div id="compare-body"><p class="lede">See <a href="docs/COMPARISON.md">COMPARISON.md</a>.</p></div>
+  </section>
+</main>
+<footer class="wrap">Prepared 10 December 2026. Fees, entry requirements and visa information shown in the prototypes are labelled samples, not facts. Images are credited in each site's IMAGE-SOURCES.md.</footer>
+
+<script>
+  var LIVE = /github\.io$/.test(location.hostname);
+  var C = [
+    { slug:'ahead', name:'Ahead', ko:'미리 사는 열두 달', kind:'bold', kindLabel:'Bold · experimental', ref:'Tracing Art (Getty) — fixed subject, moving time',
+      premise:'The student\'s goal stays fixed while a month scrubber moves from today to the end of the first semester. The scrubber is both the navigation and the itinerary.',
+      visual:'A too-early start is drawn: missed prep months fold up left of "오늘", remaining months compress.',
+      interaction:'Drag / flick / arrow-key playhead; options run as lanes on the same time axis.',
+      best:'20s–30s students imagining the year' },
+    { slug:'atlas', name:'Atlas', ko:'한눈에 보는 선택지', kind:'bold', kindLabel:'Bold · experimental', ref:'Griflan Labs — overview first, detail on zoom',
+      premise:'The whole option space is one pannable surface. The question sits at the centre; answers bloom as nodes; the itinerary is a magenta route drawn through them.',
+      visual:'Dark chart surface, one signal colour, hatched "already late" zone left of 지금.',
+      interaction:'Pick quick replies as nodes; drag the city pin to another city to redraw the route; list view for linear reading.',
+      best:'Undecided explorers' },
+    { slug:'dossier', name:'Dossier', ko:'받게 될 계획서', kind:'trust', kindLabel:'Trust-led · parents', ref:'Flourish Commerce — the deliverable on the homepage',
+      premise:'The homepage is a complete annotated sample plan (예시). Answering rewrites the document in place, section by section, with margin notes saying who confirms what.',
+      visual:'Seal-ink stamps (본인 · 학교 · 상담 · 이민) on every uncertain fact; they fill only when confirmed.',
+      interaction:'Only changed sections rewrite, with a marker highlight and "방금 고친 곳" note.',
+      best:'Parents, time-poor professionals' },
+    { slug:'guide', name:'Guide', ko:'호주 유학 안내', kind:'trust', kindLabel:'Trust-led · public-service', ref:'Lithuania Travel — AI inside ordinary search',
+      premise:'A public-service-grade guide (15 pages) whose search box understands ordinary Korean. Results show an AI answer that resolves into a saved "내 여정" page beside real guide pages.',
+      visual:'Australian road-sign system: green = wayfinding, blue = a person, yellow diamond = timing warning.',
+      interaction:'The AI restates your question as a sentence; tap any underlined word to change it; "바뀐 점" summary with undo.',
+      best:'Parents and postgraduates wanting official clarity' },
+    { slug:'route', name:'Route', ko:'경로표', kind:'hybrid', kindLabel:'Hybrid · conversation + decision', ref:'Chargetrip planner (+ KINHIVE reason cards)',
+      premise:'The conversation writes editable assumption chips; a receipt-style route recomputes live. Alternative routes each carry "왜 이 경로인가요" and an equal "맞지 않아요".',
+      visual:'Perforated paper slip, cobalt route line, dot leaders to tabular figures; hatching only where time is squeezed.',
+      interaction:'Edit a chip → the slip recomputes in place, old value struck through, the chat records the consequence.',
+      best:'Time-poor professionals, decisive graduates' }
+  ];
+  var REPO = 'https://jkoptico-creator.github.io/eduyoung-2027-';
+  function url(s) { return LIVE ? REPO + s + '/' : 'sites/' + s + '/'; }
+  function img(s, f) { return 'review-board/' + s + '/' + f; }
+  var g = document.getElementById('concepts'), b = document.getElementById('board-grid');
+  C.forEach(function (c, i) {
+    var L = String.fromCharCode(65 + i);
+    var el = document.createElement('article'); el.className = 'concept';
+    el.innerHTML =
+      '<div class="shots"><img class="d" loading="lazy" src="' + img(c.slug, 'board-d-first.png') + '" alt="' + c.name + ' desktop first viewport"><img class="m" loading="lazy" src="' + img(c.slug, 'board-m-first.png') + '" alt="' + c.name + ' mobile first viewport"></div>' +
+      '<div class="body"><div class="title"><h3>' + L + ' · ' + c.name + ' <span lang="ko" style="font-weight:500;color:#5d636b;font-size:15px">' + c.ko + '</span></h3><span class="tag ' + c.kind + '">' + c.kindLabel + '</span></div>' +
+      '<p class="ref">Reference: ' + c.ref + '</p><p style="margin:0;font-size:15px">' + c.premise + '</p>' +
+      '<dl><dt>Signature visual</dt><dd>' + c.visual + '</dd><dt>Signature interaction</dt><dd>' + c.interaction + '</dd><dt>Best for</dt><dd>' + c.best + '</dd></dl>' +
+      '<div class="actions"><a class="btn primary" href="' + url(c.slug) + '">Open ' + c.name + ' →</a><a class="btn ghost" href="' + (LIVE ? 'https://github.com/jkoptico-creator/eduyoung-2027-' + c.slug : 'sites/' + c.slug + '/DESIGN-NOTES.md') + '">' + (LIVE ? 'Repository' : 'Design notes') + '</a></div></div>';
+    g.appendChild(el);
+    var cells = '<div class="name">' + L + ' · ' + c.name + '<br><a href="' + url(c.slug) + '" style="font-weight:500;font-size:12px">open →</a></div>';
+    ['board-d-first.png','board-d-scroll.png','board-d-itinerary.png','board-m-first.png','board-m-scroll.png','board-m-itinerary.png'].forEach(function (f) {
+      cells += '<a href="' + img(c.slug, f) + '"><img loading="lazy" src="' + img(c.slug, f) + '" alt="' + c.name + ' ' + f.replace('board-','').replace('.png','') + '"></a>';
+    });
+    b.insertAdjacentHTML('beforeend', cells);
+  });
+  fetch('docs/COMPARISON.html').then(function (r) { return r.ok ? r.text() : null; }).then(function (h) { if (h) document.getElementById('compare-body').innerHTML = h; }).catch(function () {});
+</script>
+</body>
+</html>

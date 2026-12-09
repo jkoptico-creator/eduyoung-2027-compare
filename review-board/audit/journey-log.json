@@ -1,0 +1,628 @@
+{
+ "ahead-d": {
+  "errors": [],
+  "first": {
+   "vw": 1440,
+   "vh": 900,
+   "fields": [
+    {
+     "label": "질문",
+     "placeholder": "예: 멜버른에서 회계 공부, 3월 시작…",
+     "x": 82,
+     "y": 285,
+     "w": 299,
+     "h": 62,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담사와 바로 이야기하기",
+     "x": 1210,
+     "y": 8,
+     "w": 190,
+     "h": 44,
+     "partly": true,
+     "full": true,
+     "covered": false
+    },
+    {
+     "text": "상담사와 바로 이야기하기",
+     "x": 145,
+     "y": 529,
+     "w": 140,
+     "h": 16,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 1073
+  },
+  "shots": [
+   "ahead-d-1-first.png",
+   "ahead-d-2-conversation.png",
+   "ahead-d-3-itinerary.png",
+   "ahead-d-3b-scrub-end.png",
+   "ahead-d-4-handover.png",
+   "ahead-d-4b-sent.png",
+   "ahead-d-5-portal.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": [
+    "저장·인쇄"
+   ]
+  },
+  "share": {
+   "checkboxes": 11,
+   "preChecked": 10,
+   "switches": 0,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ },
+ "ahead-m": {
+  "errors": [],
+  "first": {
+   "vw": 390,
+   "vh": 844,
+   "fields": [
+    {
+     "label": "질문",
+     "placeholder": "예: 멜버른에서 회계 공부, 3월 시작…",
+     "x": 54,
+     "y": 725,
+     "w": 249,
+     "h": 66,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담사와 바로 이야기하기",
+     "x": 226,
+     "y": 6,
+     "w": 156,
+     "h": 40,
+     "partly": true,
+     "full": true,
+     "covered": false
+    },
+    {
+     "text": "상담사와 바로 이야기하기",
+     "x": 96,
+     "y": 432,
+     "w": 140,
+     "h": 16,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 1843
+  },
+  "shots": [
+   "ahead-m-1-first.png",
+   "ahead-m-2-conversation.png",
+   "ahead-m-3-itinerary.png",
+   "ahead-m-3b-scrub-end.png",
+   "ahead-m-4-handover.png",
+   "ahead-m-4b-sent.png",
+   "ahead-m-5-portal.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": []
+  },
+  "share": {
+   "checkboxes": 11,
+   "preChecked": 10,
+   "switches": 0,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ },
+ "atlas-d": {
+  "errors": [],
+  "first": {
+   "vw": 1440,
+   "vh": 900,
+   "fields": [
+    {
+     "label": "질문",
+     "placeholder": "예) 경영학 전공인데 멜버른에서 회계를 공부해 보고 싶어요…",
+     "x": 514,
+     "y": 469,
+     "w": 442,
+     "h": 79,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담사와 이야기하기 무료",
+     "x": 1248,
+     "y": 6,
+     "w": 184,
+     "h": 40,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 900
+  },
+  "shots": [
+   "atlas-d-1-first.png",
+   "atlas-d-2-conversation.png",
+   "atlas-d-3-itinerary.png",
+   "atlas-d-4-handover.png",
+   "atlas-d-4b-sent.png",
+   "atlas-d-5-portal.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": [
+    "저장·인쇄"
+   ]
+  },
+  "share": {
+   "checkboxes": 9,
+   "preChecked": 0,
+   "switches": 0,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ },
+ "atlas-m": {
+  "errors": [],
+  "first": {
+   "vw": 390,
+   "vh": 844,
+   "fields": [
+    {
+     "label": "질문",
+     "placeholder": "예) 경영학 전공인데 멜버른에서 회계를 공부해 보고 싶어요…",
+     "x": 12,
+     "y": 762,
+     "w": 276,
+     "h": 72,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담사와 이야기하기",
+     "x": 243,
+     "y": 6,
+     "w": 139,
+     "h": 40,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 2566
+  },
+  "shots": [
+   "atlas-m-1-first.png",
+   "atlas-m-2-conversation.png",
+   "atlas-m-3-itinerary.png",
+   "atlas-m-4-handover.png",
+   "atlas-m-4b-sent.png",
+   "atlas-m-5-portal.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": [
+    "저장·인쇄"
+   ]
+  },
+  "share": {
+   "checkboxes": 9,
+   "preChecked": 0,
+   "switches": 0,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ },
+ "dossier-d": {
+  "errors": [],
+  "first": {
+   "vw": 1440,
+   "vh": 900,
+   "fields": [
+    {
+     "label": "내 상황으로 바꾸기",
+     "placeholder": "예: 경영학과를 졸업했고, 멜버른에서 회계를 공부하고 싶어요. 3월에 시작할 수 있을까요?",
+     "x": 40,
+     "y": 340,
+     "w": 324,
+     "h": 128,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담사와 먼저 이야기하기",
+     "x": 1226,
+     "y": 18,
+     "w": 174,
+     "h": 40,
+     "partly": true,
+     "full": true,
+     "covered": false
+    },
+    {
+     "text": "상담사와 먼저 이야기하기",
+     "x": 40,
+     "y": 805,
+     "w": 324,
+     "h": 48,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 5353
+  },
+  "shots": [
+   "dossier-d-1-first.png",
+   "dossier-d-2-conversation.png",
+   "dossier-d-3-itinerary.png",
+   "dossier-d-3b-timeline-ledger.png",
+   "dossier-d-4-handover.png",
+   "dossier-d-4b-sent.png",
+   "dossier-d-5-portal.png",
+   "dossier-d-5b-portal-task.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": [
+    "예시로 되돌리기(저장한 내용 지우기)",
+    "인쇄 · PDF로 저장"
+   ]
+  },
+  "share": {
+   "checkboxes": 9,
+   "preChecked": 0,
+   "switches": 0,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ },
+ "dossier-m": {
+  "errors": [],
+  "first": {
+   "vw": 390,
+   "vh": 844,
+   "fields": [
+    {
+     "label": "내 상황으로 바꾸기",
+     "placeholder": "예: 경영학과를 졸업했고, 멜버른에서 회계를 공부하고 싶어요. 3월에 시작할 수 있을까요?",
+     "x": 16,
+     "y": 292,
+     "w": 358,
+     "h": 88,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담사와 먼저 이야기하기",
+     "x": 156,
+     "y": 10,
+     "w": 166,
+     "h": 40,
+     "partly": true,
+     "full": true,
+     "covered": false
+    },
+    {
+     "text": "상담사와 먼저 이야기하기",
+     "x": 120,
+     "y": 611,
+     "w": 254,
+     "h": 48,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 8764
+  },
+  "shots": [
+   "dossier-m-1-first.png",
+   "dossier-m-2-conversation.png",
+   "dossier-m-3-itinerary.png",
+   "dossier-m-3b-timeline-ledger.png",
+   "dossier-m-4-handover.png",
+   "dossier-m-4b-sent.png",
+   "dossier-m-5-portal.png",
+   "dossier-m-5b-portal-task.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": [
+    "인쇄 · PDF로 저장"
+   ]
+  },
+  "share": {
+   "checkboxes": 9,
+   "preChecked": 0,
+   "switches": 0,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ },
+ "guide-d": {
+  "errors": [],
+  "first": {
+   "vw": 1440,
+   "vh": 900,
+   "fields": [
+    {
+     "label": "호주 유학 질문 검색",
+     "placeholder": "예: 멜버른 회계 3월",
+     "x": 246,
+     "y": 392,
+     "w": 535,
+     "h": 81,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담사 연결",
+     "x": 1161,
+     "y": 14,
+     "w": 139,
+     "h": 44,
+     "partly": true,
+     "full": true,
+     "covered": false
+    },
+    {
+     "text": "상담사 연결",
+     "x": 993,
+     "y": 304,
+     "w": 147,
+     "h": 44,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 2242
+  },
+  "shots": [
+   "guide-d-1-first.png",
+   "guide-d-2-conversation.png",
+   "guide-d-2b-after-answer.png",
+   "guide-d-3-itinerary.png",
+   "guide-d-4-handover.png",
+   "guide-d-4b-sent.png",
+   "guide-d-5-portal.png",
+   "guide-d-5b-portal-task.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": [
+    "내 여정 1 개 저장함",
+    "저장됨",
+    "인쇄"
+   ]
+  },
+  "share": {
+   "checkboxes": 9,
+   "preChecked": 0,
+   "switches": 0,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ },
+ "guide-m": {
+  "errors": [],
+  "first": {
+   "vw": 390,
+   "vh": 844,
+   "fields": [
+    {
+     "label": "호주 유학 질문 검색",
+     "placeholder": "예: 멜버른 회계 3월",
+     "x": 38,
+     "y": 319,
+     "w": 236,
+     "h": 72,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담사 연결",
+     "x": 236,
+     "y": 9,
+     "w": 92,
+     "h": 42,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 4471
+  },
+  "shots": [
+   "guide-m-1-first.png",
+   "guide-m-2-conversation.png",
+   "guide-m-2b-after-answer.png",
+   "guide-m-3-itinerary.png",
+   "guide-m-4-handover.png",
+   "guide-m-4b-sent.png",
+   "guide-m-5-portal.png",
+   "guide-m-5b-portal-task.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": [
+    "내 여정 1 개 저장함",
+    "저장됨",
+    "인쇄"
+   ]
+  },
+  "share": {
+   "checkboxes": 9,
+   "preChecked": 0,
+   "switches": 0,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ },
+ "route-d": {
+  "errors": [],
+  "first": {
+   "vw": 1440,
+   "vh": 900,
+   "fields": [
+    {
+     "label": "상황이나 질문 입력",
+     "placeholder": "예: 경영학을 졸업했고, 내년 3월쯤 멜버른에서 회계를 공부하고 싶어요",
+     "x": 35,
+     "y": 787,
+     "w": 309,
+     "h": 64,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담사와 직접 상담 신청",
+     "x": 1235,
+     "y": 10,
+     "w": 185,
+     "h": 36,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 900
+  },
+  "shots": [
+   "route-d-1-first.png",
+   "route-d-2-conversation.png",
+   "route-d-2b-after-answer.png",
+   "route-d-3-itinerary.png",
+   "route-d-3b-chip-recompute.png",
+   "route-d-4-handover.png",
+   "route-d-4b-sent.png",
+   "route-d-5-portal.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": [
+    "저장·인쇄"
+   ]
+  },
+  "share": {
+   "checkboxes": 9,
+   "preChecked": 0,
+   "switches": 9,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ },
+ "route-m": {
+  "errors": [],
+  "first": {
+   "vw": 390,
+   "vh": 844,
+   "fields": [
+    {
+     "label": "상황이나 질문 입력",
+     "placeholder": "예: 경영학을 졸업했고, 내년 3월쯤 멜버른에서 회계를 공부하고 싶어요",
+     "x": 27,
+     "y": 704,
+     "w": 296,
+     "h": 64,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "humans": [
+    {
+     "text": "상담 신청",
+     "x": 308,
+     "y": 8,
+     "w": 70,
+     "h": 36,
+     "partly": true,
+     "full": true,
+     "covered": false
+    }
+   ],
+   "demoVisible": true,
+   "docH": 844
+  },
+  "shots": [
+   "route-m-1-first.png",
+   "route-m-2-conversation.png",
+   "route-m-2b-after-answer.png",
+   "route-m-3-itinerary.png",
+   "route-m-4-handover.png",
+   "route-m-4b-sent.png",
+   "route-m-5-portal.png"
+  ],
+  "itin": {
+   "contactFieldsVisible": 0,
+   "saveOrPrint": [
+    ""
+   ]
+  },
+  "share": {
+   "checkboxes": 9,
+   "preChecked": 0,
+   "switches": 9,
+   "switchesOn": 0,
+   "demoNotice": true,
+   "contactOptional": true
+  }
+ }
+}

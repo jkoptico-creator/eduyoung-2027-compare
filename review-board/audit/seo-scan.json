@@ -1,0 +1,2284 @@
+{
+ "ahead": {
+  "robotsTxt": "User-agent: *\nDisallow: /",
+  "pages": {
+   "index.html": {
+    "lang": "ko",
+    "title": "EduYoung · 오늘부터 첫 학기까지, 달마다 보는 호주 유학 (데모)",
+    "description": "공부하고 싶은 것을 평소 말투로 적으면 출국 준비부터 호주 첫 학기 끝까지 할 일과 확인할 점을 달마다 정리해 주는 EduYoung 데모예요. 상담사와 바로 이야기할 수도 있어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 0,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 내 여정표",
+     "h1: 무엇을, 어디서, 언제부터 공부하고 싶어요?",
+     "h2: 대화 전체"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 1,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 2,
+    "imgsNoAlt": 0,
+    "staticTextChars": 544,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "EducationalOrganization",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "EducationalOrganization",
+       "name": "EduYoung",
+       "legalName": "Young Education Centre Pty Ltd",
+       "foundingDate": "1998",
+       "foundingLocation": {
+        "@type": "Place",
+        "name": "Brisbane, Australia"
+       },
+       "description": "호주 유학과 생활을 알아보는 한국어 사용 학생과 가족을 돕는 유학 상담 기관",
+       "makesOffer": [
+        {
+         "@type": "Offer",
+         "price": "0",
+         "priceCurrency": "AUD",
+         "itemOffered": {
+          "@type": "Service",
+          "name": "유학 상담"
+         }
+        },
+        {
+         "@type": "Offer",
+         "price": "0",
+         "priceCurrency": "AUD",
+         "itemOffered": {
+          "@type": "Service",
+          "name": "학교 지원 대행"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "vendor/gsap.min.js",
+     "js/photos.js",
+     "js/ahead.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 499,
+    "noJsH1": [
+     "내 여정표",
+     "무엇을, 어디서, 언제부터 공부하고 싶어요?"
+    ],
+    "jsTextChars": 1134,
+    "headingsRendered": [
+     "h1(hidden): 내 여정표",
+     "h1: 무엇을, 어디서, 언제부터 공부하고 싶어요?",
+     "h2(hidden): 대화 전체"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 1,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 217005,
+    "fontBytes": 691,
+    "totalBytes": 289173
+   }
+  }
+ },
+ "atlas": {
+  "robotsTxt": "User-agent: *\nDisallow: /",
+  "pages": {
+   "index.html": {
+    "lang": "ko",
+    "title": "EduYoung Atlas · 호주 유학 선택지 지도 (데모)",
+    "description": "호주 유학의 도시, 과정, 분야, 일정을 한 장의 지도에 펼쳐 놓고 질문하는 EduYoung 상담 데모예요. 1998년 브리즈번에서 시작한 무료 유학 상담.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 0,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 호주 유학, 어떤 점이 궁금해요?",
+     "h2: ",
+     "h2: "
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 1,
+     "main": 2,
+     "footer": 0,
+     "aside": 2
+    },
+    "imgs": 1,
+    "imgsNoAlt": 0,
+    "staticTextChars": 241,
+    "mentions": {
+     "1998": false,
+     "Brisbane/브리즈번": false,
+     "무료 상담": true,
+     "무료 지원/학교 지원": false,
+     "EduYoung/에듀영": false
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "EducationalOrganization",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "EducationalOrganization",
+       "name": "EduYoung (Young Education Centre Pty Ltd)",
+       "foundingDate": "1998",
+       "foundingLocation": {
+        "@type": "Place",
+        "name": "Brisbane, Australia"
+       },
+       "description": "한국어를 쓰는 학생과 가족의 호주 유학 상담. 상담과 학교 지원은 무료이고, 도착 후 현지 지원을 해요.",
+       "makesOffer": [
+        {
+         "@type": "Offer",
+         "price": "0",
+         "priceCurrency": "AUD",
+         "itemOffered": {
+          "@type": "Service",
+          "name": "유학 상담"
+         }
+        },
+        {
+         "@type": "Offer",
+         "price": "0",
+         "priceCurrency": "AUD",
+         "itemOffered": {
+          "@type": "Service",
+          "name": "학교 지원 대행"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "js/atlas.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 203,
+    "noJsH1": [
+     "호주 유학, 어떤 점이 궁금해요?"
+    ],
+    "jsTextChars": 698,
+    "headingsRendered": [
+     "h1: 호주 유학, 어떤 점이 궁금해요?",
+     "h2: 시간",
+     "h2: 분야",
+     "h2: 과정 종류",
+     "h2: 도시",
+     "h1(hidden): 호주 유학, 어떤 점이 궁금해요?",
+     "h2(hidden): 도시",
+     "h2(hidden): 과정 종류",
+     "h2(hidden): 분야",
+     "h2(hidden): ",
+     "h2(hidden): "
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 1,
+     "main": 2,
+     "contentinfo": 0
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 183266,
+    "fontBytes": 561288,
+    "totalBytes": 797119
+   }
+  }
+ },
+ "dossier": {
+  "robotsTxt": "User-agent: *\nDisallow: /",
+  "pages": {
+   "index.html": {
+    "lang": "ko",
+    "title": "EduYoung 유학 계획서 — 예시를 내 상황으로 바꿔 보기",
+    "description": "상담 전에 받게 될 유학 계획서를 예시로 먼저 보여 드려요. 상황을 적으면 문서가 바뀌고, 연락처 없이 저장하고 인쇄할 수 있어요. 상담과 학교 지원은 무료예요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 0,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 받게 될 유학 계획서를 먼저 보여 드려요.",
+     "h2: 사람과 먼저 이야기하고 싶다면",
+     "h2: 목차 예시",
+     "h2: 계획서를 함께 읽는 사람들",
+     "h2: 상담은 이렇게 진행돼요",
+     "h3: 계획서 만들기",
+     "h3: 공유할 항목 고르기",
+     "h3: 상담사가 먼저 읽고 연락",
+     "h3: 같은 파일이 포털로",
+     "h2: 자주 묻는 질문"
+    ],
+    "landmarksStatic": {
+     "header": 2,
+     "nav": 2,
+     "main": 1,
+     "footer": 2,
+     "aside": 1
+    },
+    "imgs": 9,
+    "imgsNoAlt": 0,
+    "staticTextChars": 1780,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "EducationalOrganization",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "EducationalOrganization",
+       "name": "EduYoung",
+       "legalName": "Young Education Centre Pty Ltd",
+       "foundingDate": "1998",
+       "foundingLocation": {
+        "@type": "Place",
+        "name": "Brisbane, Australia"
+       },
+       "description": "한국어를 쓰는 학생과 가족이 호주 유학과 생활을 알아볼 수 있도록 돕는 유학 상담 기관. 상담과 학교 지원은 무료이며 도착 후 현지 지원을 합니다.",
+       "makesOffer": {
+        "@type": "Offer",
+        "itemOffered": {
+         "@type": "Service",
+         "name": "유학 상담 및 학교 지원",
+         "serviceType": "Study abroad consultation"
+        },
+        "price": "0",
+        "priceCurrency": "AUD"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "js/dossier-core.js",
+     "js/dossier-home.js"
+    ],
+    "noscript": true,
+    "noJsTextChars": 1345,
+    "noJsH1": [
+     "받게 될 유학 계획서를 먼저 보여 드려요."
+    ],
+    "jsTextChars": 4165,
+    "headingsRendered": [
+     "h1: 받게 될 유학 계획서를 먼저 보여 드려요.",
+     "h2: 사람과 먼저 이야기하고 싶다면",
+     "h2: 목차 예시",
+     "h2: 고등학교 1학년 자녀 · 브리즈번 · 2027년 7월",
+     "h3: 조건",
+     "h2: 목표",
+     "h2: 선택지 2개 · 먼저 검토할 순서대로",
+     "h3: 공립학교 국제학생 프로그램3",
+     "h4: 좋은 점",
+     "h4: 따져 볼 점",
+     "h3: 사립학교(독립·가톨릭 계열)",
+     "h4: 좋은 점",
+     "h4: 따져 볼 점",
+     "h3: 부모 동반 거주4",
+     "h4: 좋은 점",
+     "h4: 따져 볼 점",
+     "h2: 비교 같은 기준으로 나란히",
+     "h3(hidden): 공립학교 국제학생 프로그램",
+     "h3(hidden): 사립학교(독립·가톨릭 계열)",
+     "h2: 일정 순서대로 준비 가능",
+     "h2: 확인할 것 누가 무엇을",
+     "h2: 다음 단계 체크리스트",
+     "h2: 생활 미리보기 어떤 하루일지",
+     "h2: 계획서를 함께 읽는 사람들",
+     "h2: 상담은 이렇게 진행돼요",
+     "h3: 계획서 만들기",
+     "h3: 공유할 항목 고르기",
+     "h3: 상담사가 먼저 읽고 연락",
+     "h3: 같은 파일이 포털로",
+     "h2: 자주 묻는 질문"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 2,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 119205,
+    "fontBytes": 96213,
+    "totalBytes": 337883
+   },
+   "handover.html": {
+    "lang": "ko",
+    "title": "상담 요청서 — 공유할 항목 고르기 · EduYoung",
+    "description": "상담사에게 보낼 항목을 하나씩 고르는 상담 요청서예요. 고르지 않은 내용은 공유되지 않아요. 데모라서 실제로 전송되지 않아요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 0,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 상담 요청서",
+     "h2: 1 공유할 항목",
+     "h2: 2 연락 방법",
+     "h2: 3 연락처 선택",
+     "h2: 상담사가 보게 될 내용",
+     "h2: 요청서가 만들어졌어요",
+     "h3: 이제 일어나는 일"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 1,
+     "main": 1,
+     "footer": 1,
+     "aside": 1
+    },
+    "imgs": 1,
+    "imgsNoAlt": 0,
+    "staticTextChars": 685,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "js/dossier-core.js",
+     "js/dossier-handover.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 556,
+    "noJsH1": [
+     "상담 요청서"
+    ],
+    "jsTextChars": 717,
+    "headingsRendered": [
+     "h1: 상담 요청서",
+     "h2: 1 공유할 항목",
+     "h2: 2 연락 방법",
+     "h2: 3 연락처 선택",
+     "h2: 상담사가 보게 될 내용",
+     "h2(hidden): 요청서가 만들어졌어요",
+     "h3(hidden): 이제 일어나는 일"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 1,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 101191,
+    "fontBytes": 96213,
+    "totalBytes": 262969
+   },
+   "portal.html": {
+    "lang": "ko",
+    "title": "내 파일 — 학생 포털 미리보기 · EduYoung",
+    "description": "등록 후 계획서가 이어지는 학생 포털 미리보기예요. 서류마다 상태가 보이고, 남은 서류와 첫 상담 시간을 확인할 수 있어요. 데모예요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 0,
+    "viewport": true,
+    "headingsStatic": [],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 1,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 1,
+    "imgsNoAlt": 0,
+    "staticTextChars": 162,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": false,
+     "무료 지원/학교 지원": false,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "js/dossier-core.js",
+     "js/dossier-portal.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 158,
+    "noJsH1": [],
+    "jsTextChars": 277,
+    "headingsRendered": [
+     "h1: 아직 파일이 없어요"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 1,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 111195,
+    "fontBytes": 96334,
+    "totalBytes": 273094
+   }
+  }
+ },
+ "guide": {
+  "robotsTxt": "User-agent: *\nDisallow: /",
+  "pages": {
+   "index.html": {
+    "lang": "ko",
+    "title": "EduYoung 호주 유학 안내 — 도시·공부·준비 단계 가이드와 검색",
+    "description": "멜버른·골드코스트·브리즈번 도시 가이드, 대학·조기유학·어학연수 가이드, 준비 단계 안내. 궁금한 것을 그대로 검색하면 관련 안내와 내 여정 초안을 함께 보여 드려요. 상담과 학교 지원은 무료예요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 5,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 호주 유학, 궁금한 것을 그대로 검색하세요",
+     "h2: 자주 찾는 질문",
+     "h2: 사람과 먼저 이야기하고 싶다면",
+     "h2: 도시별 가이드 전체 보기",
+     "h2: 공부 종류별 가이드 전체 보기",
+     "h2: 준비 단계 전체 보기",
+     "h2: 이 안내서를 읽는 법",
+     "h2: EduYoung은 이런 곳이에요"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 2,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 10,
+    "imgsNoAlt": 0,
+    "staticTextChars": 3025,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "EducationalOrganization",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "EducationalOrganization",
+       "name": "EduYoung",
+       "legalName": "Young Education Centre Pty Ltd",
+       "foundingDate": "1998",
+       "foundingLocation": {
+        "@type": "Place",
+        "name": "Brisbane, Queensland, Australia"
+       },
+       "description": "호주 유학과 생활을 알아보는 한국어 사용 학생과 가족을 돕는 유학 상담 기관. 무료 상담, 무료 학교 지원, 도착 후 현지 지원."
+      }
+     },
+     {
+      "ok": true,
+      "type": "Service",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "Service",
+       "name": "호주 유학 상담 및 학교 지원",
+       "serviceType": "유학 상담",
+       "provider": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       },
+       "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "AUD",
+        "description": "상담과 학교 지원은 무료"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 1727,
+    "noJsH1": [
+     "호주 유학, 궁금한 것을 그대로 검색하세요"
+    ],
+    "jsTextChars": 1727,
+    "headingsRendered": [
+     "h1: 호주 유학, 궁금한 것을 그대로 검색하세요",
+     "h2: 자주 찾는 질문",
+     "h2: 사람과 먼저 이야기하고 싶다면",
+     "h2: 도시별 가이드 전체 보기",
+     "h2: 공부 종류별 가이드 전체 보기",
+     "h2: 준비 단계 전체 보기",
+     "h2: 이 안내서를 읽는 법",
+     "h2: EduYoung은 이런 곳이에요"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 2,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 429514
+   },
+   "search.html": {
+    "lang": "ko",
+    "title": "검색 결과 — EduYoung 호주 유학 안내",
+    "description": "검색어를 바탕으로 한 AI 답변(데모)과 관련 가이드 결과. AI 답변은 실제 AI가 아닌 예시 응답이에요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 5,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 검색",
+     "h2: AI 답변",
+     "h2: 가이드 결과",
+     "h3: 멜버른 유학 가이드",
+     "h3: 골드코스트 유학 가이드",
+     "h3: 브리즈번 유학 가이드",
+     "h3: 공부 종류별 가이드",
+     "h2: 사람과 확인하고 싶다면",
+     "h2: 내 여정"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 3,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 2,
+    "imgsNoAlt": 0,
+    "staticTextChars": 2031,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "검색"
+        }
+       ]
+      }
+     }
+    ],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "assets/js/site.js",
+     "assets/js/answer.js"
+    ],
+    "noscript": true,
+    "noJsTextChars": 718,
+    "noJsH1": [
+     "검색"
+    ],
+    "jsTextChars": 1383,
+    "headingsRendered": [
+     "h1: 무엇이 궁금한지 적어 주세요",
+     "h2: AI 답변",
+     "h2: 검색어가 비어 있어요",
+     "h2: 가이드 결과 전체",
+     "h3: 멜버른 유학 가이드",
+     "h3: 골드코스트 유학 가이드",
+     "h3: 브리즈번 유학 가이드",
+     "h3: 대학·대학원 유학 가이드",
+     "h3: 조기유학(초·중·고) 가이드",
+     "h3: 어학연수(영어 과정) 가이드",
+     "h3: 유학 준비 단계: 시작 시기에서 거꾸로 계산하기",
+     "h2: 사람과 확인하고 싶다면",
+     "h2(hidden): 내 여정"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 3,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 108725,
+    "fontBytes": 52639,
+    "totalBytes": 654621
+   },
+   "journey.html": {
+    "lang": "ko",
+    "title": "내 여정 — EduYoung 호주 유학 안내",
+    "description": "검색과 AI 답변(데모)으로 정리한 내 여정: 목표, 선택지, 비교표, 준비 일정, 확인할 것, 다음 단계. 조건을 바꾸면 바로 다시 계산되고, 저장과 인쇄는 연락처 없이 할 수 있어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 5,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 내 여정"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 3,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 2,
+    "imgsNoAlt": 0,
+    "staticTextChars": 1795,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "내 여정"
+        }
+       ]
+      }
+     }
+    ],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "assets/js/site.js",
+     "assets/js/journey.js"
+    ],
+    "noscript": true,
+    "noJsTextChars": 494,
+    "noJsH1": [
+     "내 여정"
+    ],
+    "jsTextChars": 618,
+    "headingsRendered": [
+     "h1: 아직 만든 여정이 없어요",
+     "h2: 예시로 시작하기",
+     "h2: 저장한 가이드"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 3,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 106494,
+    "fontBytes": 52639,
+    "totalBytes": 240180
+   },
+   "consult.html": {
+    "lang": "ko",
+    "title": "상담사 연결 — 보낼 내용을 직접 고르세요 · EduYoung",
+    "description": "내 여정에서 상담사에게 보낼 항목을 하나씩 고르고, 상담사가 보게 될 내용을 미리 확인하세요. 상담과 학교 지원은 무료예요. 데모라서 실제로 전송되지 않아요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 5,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 상담사에게 보낼 내용을 직접 고르세요",
+     "h2: 상담사가 보게 될 내용",
+     "h3: 보낸 뒤에는",
+     "h2: 상담은 이렇게 진행돼요",
+     "h2: 상담팀"
+    ],
+    "landmarksStatic": {
+     "header": 2,
+     "nav": 3,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 7,
+    "imgsNoAlt": 0,
+    "staticTextChars": 2443,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "상담사 연결"
+        }
+       ]
+      }
+     }
+    ],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "assets/js/site.js",
+     "assets/js/consult.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 1143,
+    "noJsH1": [
+     "상담사에게 보낼 내용을 직접 고르세요"
+    ],
+    "jsTextChars": 1372,
+    "headingsRendered": [
+     "h1: 상담사에게 보낼 내용을 직접 고르세요",
+     "h2: 상담사가 보게 될 내용",
+     "h3: 보낸 뒤에는",
+     "h2: 상담은 이렇게 진행돼요",
+     "h2: 상담팀"
+    ],
+    "landmarksRendered": {
+     "banner": 2,
+     "nav": 3,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 80780,
+    "fontBytes": 52639,
+    "totalBytes": 230634
+   },
+   "portal.html": {
+    "lang": "ko",
+    "title": "포털 미리보기 — 내 여정 계정 · EduYoung",
+    "description": "등록한 뒤 내 여정이 이어지는 학생 포털 미리보기. 학교 비교를 검토하고 선택을 표시하고, 서류와 상담 일정을 확인해요. 데모 계정이에요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 5,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 포털 미리보기"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 3,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 2,
+    "imgsNoAlt": 0,
+    "staticTextChars": 1772,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "내 여정",
+         "item": "journey.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "포털 미리보기"
+        }
+       ]
+      }
+     }
+    ],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "assets/js/site.js",
+     "assets/js/portal.js"
+    ],
+    "noscript": true,
+    "noJsTextChars": 472,
+    "noJsH1": [
+     "포털 미리보기"
+    ],
+    "jsTextChars": 484,
+    "headingsRendered": [
+     "h1: 포털에 이어갈 여정이 없어요"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 3,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 86269,
+    "fontBytes": 52639,
+    "totalBytes": 219955
+   },
+   "guides/index.html": {
+    "lang": "ko",
+    "title": "호주 유학 가이드 전체 — 도시, 공부 종류, 준비 단계 | EduYoung",
+    "description": "EduYoung 호주 유학 가이드 전체 목록이에요. 멜버른·골드코스트·브리즈번 도시 가이드, 대학·대학원·조기유학·어학연수 가이드, 준비 단계 안내를 한곳에 모았어요. 정보마다 누가 확인하는 내용인지 표시한 읽는 법도 함께 볼 수 있어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 6,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 호주 유학 가이드 전체",
+     "h2: 도시별 가이드",
+     "h3: 멜버른",
+     "h3: 골드코스트",
+     "h3: 브리즈번",
+     "h2: 공부 종류별 가이드",
+     "h3: 대학·대학원",
+     "h3: 조기유학(초·중·고)",
+     "h3: 어학연수(영어 과정)",
+     "h2: 준비 단계",
+     "h2: 이 안내서를 읽는 법"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 3,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 8,
+    "imgsNoAlt": 0,
+    "staticTextChars": 3148,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "CollectionPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "CollectionPage",
+       "name": "호주 유학 가이드 전체",
+       "description": "도시별 가이드(멜버른, 골드코스트, 브리즈번), 공부 종류별 가이드(대학·대학원, 조기유학, 어학연수), 준비 단계 안내와 이 안내서를 읽는 법.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../vendor/ey-engine.js",
+     "../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 1842,
+    "noJsH1": [
+     "호주 유학 가이드 전체"
+    ],
+    "jsTextChars": 1842,
+    "headingsRendered": [
+     "h1: 호주 유학 가이드 전체",
+     "h2: 도시별 가이드",
+     "h3: 멜버른",
+     "h3: 골드코스트",
+     "h3: 브리즈번",
+     "h2: 공부 종류별 가이드",
+     "h3: 대학·대학원",
+     "h3: 조기유학(초·중·고)",
+     "h3: 어학연수(영어 과정)",
+     "h2: 준비 단계",
+     "h2: 이 안내서를 읽는 법"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 3,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 619972
+   },
+   "guides/steps.html": {
+    "lang": "ko",
+    "title": "유학 준비 단계 — 시작 시기에서 거꾸로 계산하기 | EduYoung",
+    "description": "호주 유학 준비를 과정 비교, 지원, 등록, 비자, 출국과 도착의 일반적인 순서로 정리했어요. 시작 시기에서 거꾸로 일정을 잡는 방법과 서류 준비를 함께 담았어요. 비자와 법적 질문은 이 사이트가 답하지 않고 상담사가 확인해요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 5,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 유학 준비 단계: 시작 시기에서 거꾸로 계산하기",
+     "h2: 준비 순서 한눈에",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 준비는 이 순서로 진행돼요",
+     "h2: 일정은 시작 시기에서 거꾸로 계산해요",
+     "h3: 남은 기간이 짧다면",
+     "h2: 서류는 과정별로 이렇게 준비해요",
+     "h3: 대학·대학원",
+     "h3: 조기유학(초·중·고)",
+     "h3: 어학연수",
+     "h2: 비자와 법적 질문은 상담사가 확인해요",
+     "h2: 출국 전과 도착 첫 주에 할 일",
+     "h3: 출국 전",
+     "h3: 도착 첫 주",
+     "h2: 내 일정으로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 5,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 2,
+    "imgsNoAlt": 0,
+    "staticTextChars": 4600,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드",
+         "item": "guides/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "준비 단계"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "WebPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "name": "유학 준비 단계: 시작 시기에서 거꾸로 계산하기",
+       "description": "호주 유학 준비의 일반적인 순서(과정 비교, 지원, 등록, 비자, 출국과 도착), 일정을 거꾸로 잡는 방법, 서류 준비.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "about": {
+        "@type": "Thing",
+        "name": "Preparing to study in Australia"
+       },
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../vendor/ey-engine.js",
+     "../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 3297,
+    "noJsH1": [
+     "유학 준비 단계: 시작 시기에서 거꾸로 계산하기"
+    ],
+    "jsTextChars": 3297,
+    "headingsRendered": [
+     "h1: 유학 준비 단계: 시작 시기에서 거꾸로 계산하기",
+     "h2: 준비 순서 한눈에",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 준비는 이 순서로 진행돼요",
+     "h2: 일정은 시작 시기에서 거꾸로 계산해요",
+     "h3: 남은 기간이 짧다면",
+     "h2: 서류는 과정별로 이렇게 준비해요",
+     "h3: 대학·대학원",
+     "h3: 조기유학(초·중·고)",
+     "h3: 어학연수",
+     "h2: 비자와 법적 질문은 상담사가 확인해요",
+     "h2: 출국 전과 도착 첫 주에 할 일",
+     "h3: 출국 전",
+     "h3: 도착 첫 주",
+     "h2: 내 일정으로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 5,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 204552
+   },
+   "guides/city/index.html": {
+    "lang": "ko",
+    "title": "도시별 호주 유학 가이드 — 멜버른, 골드코스트, 브리즈번 | EduYoung",
+    "description": "멜버른, 골드코스트, 브리즈번의 생활 분위기와 교통, 학교 찾는 방법을 도시별로 정리했어요. 세 도시를 나란히 비교하는 표와, 도시를 고를 때 무엇을 어디에 확인하면 되는지 기준표를 함께 담았어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 6,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 도시별 유학 가이드",
+     "h2: 멜버른",
+     "h2: 골드코스트",
+     "h2: 브리즈번",
+     "h2: 세 도시를 나란히 보면",
+     "h2: 도시를 고르는 기준"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 3,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 5,
+    "imgsNoAlt": 0,
+    "staticTextChars": 3112,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드",
+         "item": "guides/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "도시"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "CollectionPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "CollectionPage",
+       "name": "도시별 호주 유학 가이드",
+       "description": "멜버른, 골드코스트, 브리즈번의 생활 분위기, 교통, 학교 찾는 방법과 도시를 고르는 기준.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../../vendor/ey-engine.js",
+     "../../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 1808,
+    "noJsH1": [
+     "도시별 유학 가이드"
+    ],
+    "jsTextChars": 1808,
+    "headingsRendered": [
+     "h1: 도시별 유학 가이드",
+     "h2: 멜버른",
+     "h2: 골드코스트",
+     "h2: 브리즈번",
+     "h2: 세 도시를 나란히 보면",
+     "h2: 도시를 고르는 기준"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 3,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 413346
+   },
+   "guides/city/melbourne.html": {
+    "lang": "ko",
+    "title": "멜버른 유학 가이드 — 생활, 트램 교통, 학교 찾는 법 | EduYoung",
+    "description": "빅토리아주의 주도 멜버른에서 공부를 생각할 때 알아 둘 생활 분위기, 트램 중심의 교통, 대학·어학원·초중고를 찾는 순서를 정리했어요. 학비와 입학 요건은 학교에, 비자는 상담사에게 확인할 항목으로 따로 표시했어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 6,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 멜버른 유학 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 멜버른은 어떤 도시인가요",
+     "h3: 계절과 날씨",
+     "h3: 어느 동네에 살지",
+     "h2: 이 도시의 하루를 상상해 보면",
+     "h2: 트램, 기차, 버스로 다녀요",
+     "h2: 멜버른에서 공부할 곳을 찾는 순서",
+     "h2: 자녀와 함께라면: 초·중·고 찾기",
+     "h2: 멜버른 학교에 확인할 것",
+     "h2: 이 도시로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 5,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 3,
+    "imgsNoAlt": 0,
+    "staticTextChars": 4615,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드",
+         "item": "guides/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "도시",
+         "item": "guides/city/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 4,
+         "name": "멜버른"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "WebPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "name": "멜버른 유학 가이드",
+       "description": "빅토리아주의 주도 멜버른의 생활 분위기, 트램 중심의 교통, 대학·어학원·초중고를 찾는 순서와 학교에 확인할 항목.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "about": {
+        "@type": "City",
+        "name": "Melbourne",
+        "containedInPlace": {
+         "@type": "State",
+         "name": "Victoria"
+        }
+       },
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../../vendor/ey-engine.js",
+     "../../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 3311,
+    "noJsH1": [
+     "멜버른 유학 가이드"
+    ],
+    "jsTextChars": 3311,
+    "headingsRendered": [
+     "h1: 멜버른 유학 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 멜버른은 어떤 도시인가요",
+     "h3: 계절과 날씨",
+     "h3: 어느 동네에 살지",
+     "h2: 이 도시의 하루를 상상해 보면",
+     "h2: 트램, 기차, 버스로 다녀요",
+     "h2: 멜버른에서 공부할 곳을 찾는 순서",
+     "h2: 자녀와 함께라면: 초·중·고 찾기",
+     "h2: 멜버른 학교에 확인할 것",
+     "h2: 이 도시로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 5,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 477114
+   },
+   "guides/city/brisbane.html": {
+    "lang": "ko",
+    "title": "브리즈번 유학 가이드 — 강변 생활, 교통, 학교 찾는 법 | EduYoung",
+    "description": "퀸즐랜드주의 주도 브리즈번의 생활 분위기와 버스·기차·페리 교통, 대학·어학원·초중고를 찾는 순서를 정리했어요. EduYoung이 1998년에 시작한 도시예요. 학비와 입학 요건은 학교에, 비자는 상담사에게 확인할 항목으로 표시했어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 6,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 브리즈번 유학 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 브리즈번은 어떤 도시인가요",
+     "h3: 계절과 날씨",
+     "h3: 어느 동네에 살지",
+     "h2: 이 도시의 하루를 상상해 보면",
+     "h2: 버스, 기차, 페리로 다녀요",
+     "h2: 브리즈번에서 공부할 곳을 찾는 순서",
+     "h2: 자녀와 함께라면: 초·중·고 찾기",
+     "h2: 브리즈번 학교에 확인할 것",
+     "h2: 이 도시로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 5,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 3,
+    "imgsNoAlt": 0,
+    "staticTextChars": 4570,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드",
+         "item": "guides/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "도시",
+         "item": "guides/city/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 4,
+         "name": "브리즈번"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "WebPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "name": "브리즈번 유학 가이드",
+       "description": "퀸즐랜드주의 주도 브리즈번의 생활 분위기, 버스·기차·페리 교통, 대학·어학원·초중고를 찾는 순서와 학교에 확인할 항목.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "about": {
+        "@type": "City",
+        "name": "Brisbane",
+        "containedInPlace": {
+         "@type": "State",
+         "name": "Queensland"
+        }
+       },
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../../vendor/ey-engine.js",
+     "../../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 3267,
+    "noJsH1": [
+     "브리즈번 유학 가이드"
+    ],
+    "jsTextChars": 3267,
+    "headingsRendered": [
+     "h1: 브리즈번 유학 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 브리즈번은 어떤 도시인가요",
+     "h3: 계절과 날씨",
+     "h3: 어느 동네에 살지",
+     "h2: 이 도시의 하루를 상상해 보면",
+     "h2: 버스, 기차, 페리로 다녀요",
+     "h2: 브리즈번에서 공부할 곳을 찾는 순서",
+     "h2: 자녀와 함께라면: 초·중·고 찾기",
+     "h2: 브리즈번 학교에 확인할 것",
+     "h2: 이 도시로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 5,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 785658
+   },
+   "guides/city/gold-coast.html": {
+    "lang": "ko",
+    "title": "골드코스트 유학 가이드 — 해변 생활권, 교통, 학교 찾는 법 | EduYoung",
+    "description": "퀸즐랜드 남동부 해안 도시 골드코스트의 생활 분위기와 경전철·버스 교통, 조기유학과 어학연수를 위한 학교 찾는 순서를 정리했어요. 학비·입학 요건은 학교에, 18세 미만 보호와 비자는 상담사에게 확인할 항목으로 표시했어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 6,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 골드코스트 유학 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 골드코스트는 어떤 도시인가요",
+     "h3: 계절과 날씨",
+     "h3: 어느 동네에 살지",
+     "h2: 이 도시의 하루를 상상해 보면",
+     "h2: 경전철, 버스, 기차로 다녀요",
+     "h2: 골드코스트에서 공부할 곳을 찾는 순서",
+     "h2: 자녀와 함께라면: 초·중·고 찾기",
+     "h3: 홈스테이와 부모 동반",
+     "h2: 골드코스트 학교에 확인할 것",
+     "h2: 이 도시로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 5,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 3,
+    "imgsNoAlt": 0,
+    "staticTextChars": 4682,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드",
+         "item": "guides/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "도시",
+         "item": "guides/city/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 4,
+         "name": "골드코스트"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "WebPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "name": "골드코스트 유학 가이드",
+       "description": "퀸즐랜드 남동부 해안 도시 골드코스트의 생활 분위기, 경전철·버스 교통, 조기유학과 어학연수를 위한 학교 찾는 순서와 확인할 항목.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "about": {
+        "@type": "City",
+        "name": "Gold Coast",
+        "containedInPlace": {
+         "@type": "State",
+         "name": "Queensland"
+        }
+       },
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../../vendor/ey-engine.js",
+     "../../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 3377,
+    "noJsH1": [
+     "골드코스트 유학 가이드"
+    ],
+    "jsTextChars": 3377,
+    "headingsRendered": [
+     "h1: 골드코스트 유학 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 골드코스트는 어떤 도시인가요",
+     "h3: 계절과 날씨",
+     "h3: 어느 동네에 살지",
+     "h2: 이 도시의 하루를 상상해 보면",
+     "h2: 경전철, 버스, 기차로 다녀요",
+     "h2: 골드코스트에서 공부할 곳을 찾는 순서",
+     "h2: 자녀와 함께라면: 초·중·고 찾기",
+     "h3: 홈스테이와 부모 동반",
+     "h2: 골드코스트 학교에 확인할 것",
+     "h2: 이 도시로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 5,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 311918
+   },
+   "guides/study/index.html": {
+    "lang": "ko",
+    "title": "공부 종류별 호주 유학 가이드 — 대학·대학원, 조기유학, 어학연수 | EduYoung",
+    "description": "호주 유학을 공부 종류별로 정리했어요. 대학·대학원(학사, 석사, 대학원 디플로마), 조기유학(초·중·고), 어학연수(영어 과정)의 차이를 한 표로 비교하고, 과정마다 먼저 확인할 항목과 자세한 가이드로 이어지는 링크를 담았어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 6,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 공부 종류별 유학 가이드",
+     "h2: 대학·대학원",
+     "h2: 조기유학(초·중·고)",
+     "h2: 어학연수(영어 과정)",
+     "h2: 과정 종류 한눈에"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 3,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 5,
+    "imgsNoAlt": 0,
+    "staticTextChars": 2827,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드",
+         "item": "guides/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "공부 종류"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "CollectionPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "CollectionPage",
+       "name": "공부 종류별 호주 유학 가이드",
+       "description": "대학·대학원, 조기유학(초·중·고), 어학연수(영어 과정)의 차이와 과정마다 먼저 확인할 항목.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../../vendor/ey-engine.js",
+     "../../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 1522,
+    "noJsH1": [
+     "공부 종류별 유학 가이드"
+    ],
+    "jsTextChars": 1522,
+    "headingsRendered": [
+     "h1: 공부 종류별 유학 가이드",
+     "h2: 대학·대학원",
+     "h2: 조기유학(초·중·고)",
+     "h2: 어학연수(영어 과정)",
+     "h2: 과정 종류 한눈에"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 3,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 414388
+   },
+   "guides/study/university.html": {
+    "lang": "ko",
+    "title": "대학·대학원 유학 가이드 — 학사, 석사, 대학원 디플로마 비교 | EduYoung",
+    "description": "호주 대학과 대학원 과정의 종류를 학사, 석사, 대학원 디플로마·서티피케이트, 영어 연계 과정, 직업교육 디플로마로 나눠 설명하고 지원 순서를 정리했어요. 입학 요건과 영어 점수 기준은 학교마다 달라 확인할 항목으로 적었어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 6,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 대학·대학원 유학 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 과정 종류를 먼저 구분해요",
+     "h2: 학사: 학위를 처음 시작할 때",
+     "h2: 석사: 전공을 깊게 하거나 바꿀 때",
+     "h2: 대학원 디플로마·서티피케이트: 짧게 전문 분야를 배울 때",
+     "h2: 영어·진학 연계 과정: 바로 입학이 어려울 때",
+     "h2: 직업교육 디플로마: 실무 중심으로 배울 때",
+     "h2: 영어 요건은 이렇게 확인해요",
+     "h2: 지원부터 CoE까지의 순서",
+     "h2: 대학·대학원에 확인할 것",
+     "h2: 이 과정으로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 5,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 3,
+    "imgsNoAlt": 0,
+    "staticTextChars": 5418,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드",
+         "item": "guides/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "공부 종류",
+         "item": "guides/study/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 4,
+         "name": "대학·대학원"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "WebPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "name": "대학·대학원 유학 가이드",
+       "description": "호주 학사, 석사, 대학원 디플로마·서티피케이트, 영어 연계 과정, 직업교육 디플로마의 차이와 지원 순서, 학교에 확인할 항목.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "about": {
+        "@type": "Thing",
+        "name": "Undergraduate and postgraduate study in Australia"
+       },
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../../vendor/ey-engine.js",
+     "../../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 4114,
+    "noJsH1": [
+     "대학·대학원 유학 가이드"
+    ],
+    "jsTextChars": 4114,
+    "headingsRendered": [
+     "h1: 대학·대학원 유학 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 과정 종류를 먼저 구분해요",
+     "h2: 학사: 학위를 처음 시작할 때",
+     "h2: 석사: 전공을 깊게 하거나 바꿀 때",
+     "h2: 대학원 디플로마·서티피케이트: 짧게 전문 분야를 배울 때",
+     "h2: 영어·진학 연계 과정: 바로 입학이 어려울 때",
+     "h2: 직업교육 디플로마: 실무 중심으로 배울 때",
+     "h2: 영어 요건은 이렇게 확인해요",
+     "h2: 지원부터 CoE까지의 순서",
+     "h2: 대학·대학원에 확인할 것",
+     "h2: 이 과정으로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 5,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 678592
+   },
+   "guides/study/school.html": {
+    "lang": "ko",
+    "title": "조기유학(초·중·고) 가이드 — 공립·사립, 학년 배정, 홈스테이 | EduYoung",
+    "description": "호주 초·중·고 조기유학을 처음 알아보는 부모를 위해 공립과 사립 학교의 차이, 학년 배정, 홈스테이와 부모 동반, 지원 순서를 정리했어요. 학비와 입학은 학교에, 18세 미만 보호 요건과 비자는 상담사에게 확인할 항목으로 표시했어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 6,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 조기유학(초·중·고) 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 학교 유형부터 구분해요",
+     "h2: 공립학교는 주 교육부를 거쳐요",
+     "h2: 사립학교는 학교마다 절차가 달라요",
+     "h2: 학년은 나이와 이전 학업으로 정해져요",
+     "h3: 11·12학년에 들어갈 때",
+     "h2: 홈스테이: 자녀 혼자 지낼 때",
+     "h2: 부모 동반: 가족이 함께 갈 때",
+     "h2: 지원은 이 순서로 진행돼요",
+     "h2: 학교에 확인할 것",
+     "h2: 자녀 학교로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 5,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 3,
+    "imgsNoAlt": 0,
+    "staticTextChars": 4965,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드",
+         "item": "guides/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "공부 종류",
+         "item": "guides/study/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 4,
+         "name": "조기유학(초·중·고)"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "WebPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "name": "조기유학(초·중·고) 가이드",
+       "description": "호주 초·중·고 공립과 사립 학교의 차이, 학년 배정, 홈스테이와 부모 동반, 지원 순서와 학교에 확인할 항목.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "about": {
+        "@type": "Thing",
+        "name": "Primary and secondary schooling in Australia for international students"
+       },
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../../vendor/ey-engine.js",
+     "../../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 3663,
+    "noJsH1": [
+     "조기유학(초·중·고) 가이드"
+    ],
+    "jsTextChars": 3663,
+    "headingsRendered": [
+     "h1: 조기유학(초·중·고) 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 학교 유형부터 구분해요",
+     "h2: 공립학교는 주 교육부를 거쳐요",
+     "h2: 사립학교는 학교마다 절차가 달라요",
+     "h2: 학년은 나이와 이전 학업으로 정해져요",
+     "h3: 11·12학년에 들어갈 때",
+     "h2: 홈스테이: 자녀 혼자 지낼 때",
+     "h2: 부모 동반: 가족이 함께 갈 때",
+     "h2: 지원은 이 순서로 진행돼요",
+     "h2: 학교에 확인할 것",
+     "h2: 자녀 학교로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 5,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 373968
+   },
+   "guides/study/english.html": {
+    "lang": "ko",
+    "title": "어학연수(영어 과정) 가이드 — 일반 영어, 시험 대비, EAP | EduYoung",
+    "description": "호주 어학연수의 영어 과정(ELICOS)을 일반 영어, 시험 대비, 진학 영어(EAP)로 나눠 설명하고 기간을 정하는 방법을 정리했어요. 진학 전에 영어 과정을 먼저 들을지 고민될 때 보세요. 학비와 레벨 배정은 학교에 확인해요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 6,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 어학연수(영어 과정) 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 목적에 따라 과정이 나뉘어요",
+     "h2: 일반 영어: 기초부터 생활 영어까지",
+     "h2: 시험 대비: 점수가 필요할 때",
+     "h2: 진학 영어(EAP): 대학 수업을 준비할 때",
+     "h2: 기간은 지금 레벨과 목표로 정해요",
+     "h2: 어학원에 확인할 것",
+     "h2: 영어 과정으로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 5,
+     "main": 1,
+     "footer": 1,
+     "aside": 0
+    },
+    "imgs": 3,
+    "imgsNoAlt": 0,
+    "staticTextChars": 4337,
+    "mentions": {
+     "1998": true,
+     "Brisbane/브리즈번": true,
+     "무료 상담": true,
+     "무료 지원/학교 지원": true,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "BreadcrumbList",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "홈",
+         "item": "index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "가이드",
+         "item": "guides/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "공부 종류",
+         "item": "guides/study/index.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 4,
+         "name": "어학연수"
+        }
+       ]
+      }
+     },
+     {
+      "ok": true,
+      "type": "WebPage",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "name": "어학연수(영어 과정) 가이드",
+       "description": "호주 영어 과정(ELICOS)의 일반 영어, 시험 대비, 진학 영어(EAP)의 차이와 기간을 정하는 방법, 학교에 확인할 항목.",
+       "inLanguage": "ko",
+       "dateModified": "2026-12-09",
+       "about": {
+        "@type": "Thing",
+        "name": "English language courses (ELICOS) in Australia"
+       },
+       "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "EduYoung"
+       }
+      }
+     }
+    ],
+    "scripts": [
+     "../../vendor/ey-engine.js",
+     "../../assets/js/site.js"
+    ],
+    "noscript": false,
+    "noJsTextChars": 3035,
+    "noJsH1": [
+     "어학연수(영어 과정) 가이드"
+    ],
+    "jsTextChars": 3035,
+    "headingsRendered": [
+     "h1: 어학연수(영어 과정) 가이드",
+     "h2: 한눈에 보기",
+     "h2: 이 페이지의 내용",
+     "h2: 이 페이지로 알 수 있는 것",
+     "h2: 이 페이지로 알 수 없는 것",
+     "h2: 목적에 따라 과정이 나뉘어요",
+     "h2: 일반 영어: 기초부터 생활 영어까지",
+     "h2: 시험 대비: 점수가 필요할 때",
+     "h2: 진학 영어(EAP): 대학 수업을 준비할 때",
+     "h2: 기간은 지금 레벨과 목표로 정해요",
+     "h2: 어학원에 확인할 것",
+     "h2: 영어 과정으로 물어보기",
+     "h2: 사람과 확인하기"
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 5,
+     "main": 1,
+     "contentinfo": 1
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 74076,
+    "fontBytes": 52639,
+    "totalBytes": 408452
+   }
+  }
+ },
+ "route": {
+  "robotsTxt": "User-agent: *\nDisallow: /",
+  "pages": {
+   "index.html": {
+    "lang": "ko",
+    "title": "호주 유학 경로 플래너 · EduYoung (데모)",
+    "description": "상황을 적으면 호주 유학 경로표가 바로 계산되는 EduYoung 데모 플래너. 가정을 고치면 기간, 샘플 비용대, 확인할 질문이 다시 계산돼요. 연락처 없이 저장·인쇄할 수 있어요.",
+    "robots": "noindex, nofollow",
+    "canonical": null,
+    "og": 0,
+    "viewport": true,
+    "headingsStatic": [
+     "h1: 호주 유학 경로 플래너",
+     "h2: 유미 AI 경로 상담 실제 AI가 아닌 예시 응답",
+     "h2: 계산에 쓴 가정",
+     "h3: "
+    ],
+    "landmarksStatic": {
+     "header": 1,
+     "nav": 2,
+     "main": 1,
+     "footer": 0,
+     "aside": 0
+    },
+    "imgs": 1,
+    "imgsNoAlt": 0,
+    "staticTextChars": 261,
+    "mentions": {
+     "1998": false,
+     "Brisbane/브리즈번": false,
+     "무료 상담": false,
+     "무료 지원/학교 지원": false,
+     "EduYoung/에듀영": true
+    },
+    "jsonld": [
+     {
+      "ok": true,
+      "type": "EducationalOrganization",
+      "obj": {
+       "@context": "https://schema.org",
+       "@type": "EducationalOrganization",
+       "name": "EduYoung",
+       "legalName": "Young Education Centre Pty Ltd",
+       "foundingDate": "1998",
+       "foundingLocation": {
+        "@type": "Place",
+        "name": "Brisbane, Australia"
+       },
+       "makesOffer": [
+        {
+         "@type": "Offer",
+         "price": "0",
+         "priceCurrency": "AUD",
+         "itemOffered": {
+          "@type": "Service",
+          "name": "호주 유학 상담"
+         }
+        },
+        {
+         "@type": "Offer",
+         "price": "0",
+         "priceCurrency": "AUD",
+         "itemOffered": {
+          "@type": "Service",
+          "name": "학교 지원 대행"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "scripts": [
+     "vendor/ey-engine.js",
+     "js/route.js"
+    ],
+    "noscript": true,
+    "noJsTextChars": 214,
+    "noJsH1": [
+     "호주 유학 경로 플래너"
+    ],
+    "jsTextChars": 720,
+    "headingsRendered": [
+     "h1: 호주 유학 경로 플래너",
+     "h2: 유미 AI 경로 상담",
+     "h2: 계산에 쓴 가정",
+     "h2: 상황을 적으면 경로가 계산돼요",
+     "h3: 준비 일정",
+     "h3: 이 경로의 하루",
+     "h3(hidden): "
+    ],
+    "landmarksRendered": {
+     "banner": 1,
+     "nav": 2,
+     "main": 1,
+     "contentinfo": 0
+    },
+    "imgsNoAltRendered": 0,
+    "jsBytes": 156812,
+    "fontBytes": 731,
+    "totalBytes": 222415
+   }
+  }
+ }
+}
